@@ -89,6 +89,7 @@ Returns raw magnetic flux density data from magnetometer. (Y axis)
 `int16_t get_mz()`
 
 Returns raw magnetic flux density data from magnetometer. (Z axis)
+
 ---------------------------
 
 **Private Functions**
