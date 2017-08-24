@@ -54,41 +54,47 @@ Reads data from the gyroscope.
 Reads data from the magnetometer. 
 
 
-`int16_t get_ax()`
+---------------------------
 
-Returns  raw acceleration data from accelerometer. (X axis) 
+**Public variables**
 
-`int16_t get_ay()`
 
-Returns  raw acceleration data from accelerometer. (y axis) 
+`int16_t ax`
 
-`int16_t get_az()`
+Stores raw acceleration data from X axis.
 
-Returns  raw acceleration data from accelerometer. (Z axis) 
 
-`int16_t get_gx()`
+`int16_t ay`
 
-Returns raw rotation data from gyroscope. (X axis)
+Stores raw acceleration data from Y axis.
 
-`int16_t get_gy()`
+`int16_t az`
 
-Returns raw rotation data from gyroscope. (Y axis)
+Stores raw acceleration data from Z axis.
 
-`int16_t get_gz()`
+`int16_t gx`
 
-Returns raw rotation data from gyroscope. (Z axis)
+Stores raw rotation data from X axis.
 
-`int16_t get_mx()`
+`int16_t gy`
 
-Returns raw magnetic flux density data from magnetometer. (X axis)
+Stores raw rotation data from Y axis.
 
-`int16_t get_my()`
+`int16_t gz`
 
-Returns raw magnetic flux density data from magnetometer. (Y axis)
+Stores raw rotation data from Z axis.
 
-`int16_t get_mz()`
+`int16_t mx`
 
-Returns raw magnetic flux density data from magnetometer. (Z axis)
+Stores raw magnetic flux data from X axis.
+
+`int16_t my`
+
+Stores raw magnetic flux data from Y axis.
+
+`int16_t mz`
+
+Stores raw magnetic flux data from Z axis.
 
 ---------------------------
 
